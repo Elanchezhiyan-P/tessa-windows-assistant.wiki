@@ -8,6 +8,10 @@ There is no account and no telemetry.
 
 **Current version: 2.0.0** · Windows 10 and 11, 64-bit · [Download the latest release](https://github.com/Elanchezhiyan-P/tessa-windows-assistant/releases)
 
+## Demo
+
+▶️ [Watch the demo video](https://github.com/Elanchezhiyan-P/tessa-windows-assistant/blob/dev/video/Tessa.mp4)
+
 ## Start here
 
 | If you want to... | Read |
